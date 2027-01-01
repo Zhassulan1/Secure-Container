@@ -12,7 +12,7 @@ COPY . .
 RUN CGO_ENABLED=0 go build -ldflags="-w -s" -o main.out ./cmd/
 
 
-FROM alpine:3.24 AS runtime
+FROM alpine:3.25 AS runtime
 
 # Install only the needed packages
 RUN apk upgrade --no-cache && apk add --no-cache nginx
